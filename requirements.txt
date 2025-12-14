@@ -1,0 +1,11 @@
+gradio
+torch
+torchvision
+transformers
+pillow
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+tqdm
